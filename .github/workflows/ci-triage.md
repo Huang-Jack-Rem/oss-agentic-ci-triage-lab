@@ -9,6 +9,7 @@ permissions:
   contents: read
   actions: read
 safe-outputs:
+  threat-detection: false
   create-issue:
     title-prefix: "[ci-triage] "
     labels: ["ci-failure", "triage"]
