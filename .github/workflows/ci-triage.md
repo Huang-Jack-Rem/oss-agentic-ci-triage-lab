@@ -4,6 +4,7 @@ on:
     workflows: ["CI"]
     types: [completed]
     branches: ["main"]
+engine: gemini
 permissions:
   contents: read
   actions: read
